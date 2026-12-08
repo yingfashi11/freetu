@@ -1,17 +1,30 @@
 {
-  "schema": "fn.safe-box.backup.v1",
-  "exportedAt": "2026-12-08T06:34:08.571Z",
+  "schema": "fn.safe-box.backup.v3",
+  "exportedAt": "2026-12-08T16:32:40.825Z",
   "kind": "genre",
   "counts": {
     "genre": 100,
+    "pinnedGenre": 13,
     "total": 100
   },
   "genre": [
+    "人妻",
+    "NTR",
+    "寡妇",
+    "养女",
+    "媚药",
+    "出轨",
+    "羞耻",
+    "OL",
+    "未亡人",
+    "强奸",
+    "羞辱",
+    "凌辱",
+    "叔母",
     "69",
     "暗黑系",
     "不穿内裤",
     "潮吹",
-    "出轨",
     "处男",
     "打手枪",
     "单体",
@@ -23,7 +36,6 @@
     "高清",
     "高挑",
     "高中生",
-    "寡妇",
     "黑人",
     "后宫",
     "后入",
@@ -43,7 +55,6 @@
     "恋腿癖",
     "恋物",
     "恋物癖",
-    "凌辱",
     "露出",
     "乱交",
     "乱伦",
@@ -51,7 +62,6 @@
     "美脚",
     "美尻",
     "美腿",
-    "媚药",
     "秘书",
     "模特",
     "内裤",
@@ -68,13 +78,10 @@
     "女医生",
     "破解",
     "骑乘位",
-    "强奸",
     "情侶",
-    "人妻",
     "乳交",
     "深喉",
     "受孕",
-    "叔母",
     "熟女",
     "丝袜",
     "私处近拍",
@@ -83,18 +90,14 @@
     "舔阴",
     "偷窥",
     "吞精",
-    "未亡人",
     "温泉",
     "无码破解",
     "新娘",
     "性感内衣",
-    "羞耻",
-    "羞辱",
     "学生妹",
     "颜射",
     "顏射",
     "顔射",
-    "养女",
     "淫语",
     "泳装",
     "瑜伽·健身",
@@ -104,8 +107,555 @@
     "主观视角",
     "自慰",
     "M女",
-    "NTR",
-    "OL",
     "SM"
+  ],
+  "pinnedGenre": [
+    "人妻",
+    "NTR",
+    "寡妇",
+    "养女",
+    "媚药",
+    "出轨",
+    "羞耻",
+    "OL",
+    "未亡人",
+    "强奸",
+    "羞辱",
+    "凌辱",
+    "叔母"
+  ],
+  "pinnedWords": [
+    "人妻",
+    "NTR",
+    "寡妇",
+    "养女",
+    "媚药",
+    "出轨",
+    "羞耻",
+    "OL",
+    "未亡人",
+    "强奸",
+    "羞辱",
+    "凌辱",
+    "叔母"
+  ],
+  "pinned": {
+    "genre": [
+      "人妻",
+      "NTR",
+      "寡妇",
+      "养女",
+      "媚药",
+      "出轨",
+      "羞耻",
+      "OL",
+      "未亡人",
+      "强奸",
+      "羞辱",
+      "凌辱",
+      "叔母"
+    ]
+  },
+  "items": [
+    {
+      "name": "人妻",
+      "pinned": true,
+      "order": 0
+    },
+    {
+      "name": "NTR",
+      "pinned": true,
+      "order": 1
+    },
+    {
+      "name": "寡妇",
+      "pinned": true,
+      "order": 2
+    },
+    {
+      "name": "养女",
+      "pinned": true,
+      "order": 3
+    },
+    {
+      "name": "媚药",
+      "pinned": true,
+      "order": 4
+    },
+    {
+      "name": "出轨",
+      "pinned": true,
+      "order": 5
+    },
+    {
+      "name": "羞耻",
+      "pinned": true,
+      "order": 6
+    },
+    {
+      "name": "OL",
+      "pinned": true,
+      "order": 7
+    },
+    {
+      "name": "未亡人",
+      "pinned": true,
+      "order": 8
+    },
+    {
+      "name": "强奸",
+      "pinned": true,
+      "order": 9
+    },
+    {
+      "name": "羞辱",
+      "pinned": true,
+      "order": 10
+    },
+    {
+      "name": "凌辱",
+      "pinned": true,
+      "order": 11
+    },
+    {
+      "name": "叔母",
+      "pinned": true,
+      "order": 12
+    },
+    {
+      "name": "69",
+      "pinned": false,
+      "order": 13
+    },
+    {
+      "name": "暗黑系",
+      "pinned": false,
+      "order": 14
+    },
+    {
+      "name": "不穿内裤",
+      "pinned": false,
+      "order": 15
+    },
+    {
+      "name": "潮吹",
+      "pinned": false,
+      "order": 16
+    },
+    {
+      "name": "处男",
+      "pinned": false,
+      "order": 17
+    },
+    {
+      "name": "打手枪",
+      "pinned": false,
+      "order": 18
+    },
+    {
+      "name": "单体",
+      "pinned": false,
+      "order": 19
+    },
+    {
+      "name": "多人",
+      "pinned": false,
+      "order": 20
+    },
+    {
+      "name": "多P",
+      "pinned": false,
+      "order": 21
+    },
+    {
+      "name": "放尿",
+      "pinned": false,
+      "order": 22
+    },
+    {
+      "name": "夫妻交换",
+      "pinned": false,
+      "order": 23
+    },
+    {
+      "name": "高跟鞋",
+      "pinned": false,
+      "order": 24
+    },
+    {
+      "name": "高清",
+      "pinned": false,
+      "order": 25
+    },
+    {
+      "name": "高挑",
+      "pinned": false,
+      "order": 26
+    },
+    {
+      "name": "高中生",
+      "pinned": false,
+      "order": 27
+    },
+    {
+      "name": "黑人",
+      "pinned": false,
+      "order": 28
+    },
+    {
+      "name": "后宫",
+      "pinned": false,
+      "order": 29
+    },
+    {
+      "name": "后入",
+      "pinned": false,
+      "order": 30
+    },
+    {
+      "name": "护士",
+      "pinned": false,
+      "order": 31
+    },
+    {
+      "name": "护士装",
+      "pinned": false,
+      "order": 32
+    },
+    {
+      "name": "纪录片",
+      "pinned": false,
+      "order": 33
+    },
+    {
+      "name": "妓女",
+      "pinned": false,
+      "order": 34
+    },
+    {
+      "name": "家教",
+      "pinned": false,
+      "order": 35
+    },
+    {
+      "name": "假阳具",
+      "pinned": false,
+      "order": 36
+    },
+    {
+      "name": "监禁",
+      "pinned": false,
+      "order": 37
+    },
+    {
+      "name": "近亲",
+      "pinned": false,
+      "order": 38
+    },
+    {
+      "name": "巨乳",
+      "pinned": false,
+      "order": 39
+    },
+    {
+      "name": "空姐",
+      "pinned": false,
+      "order": 40
+    },
+    {
+      "name": "辣妹",
+      "pinned": false,
+      "order": 41
+    },
+    {
+      "name": "滥交",
+      "pinned": false,
+      "order": 42
+    },
+    {
+      "name": "连裤袜",
+      "pinned": false,
+      "order": 43
+    },
+    {
+      "name": "恋腿癖",
+      "pinned": false,
+      "order": 44
+    },
+    {
+      "name": "恋物",
+      "pinned": false,
+      "order": 45
+    },
+    {
+      "name": "恋物癖",
+      "pinned": false,
+      "order": 46
+    },
+    {
+      "name": "露出",
+      "pinned": false,
+      "order": 47
+    },
+    {
+      "name": "乱交",
+      "pinned": false,
+      "order": 48
+    },
+    {
+      "name": "乱伦",
+      "pinned": false,
+      "order": 49
+    },
+    {
+      "name": "轮奸",
+      "pinned": false,
+      "order": 50
+    },
+    {
+      "name": "美脚",
+      "pinned": false,
+      "order": 51
+    },
+    {
+      "name": "美尻",
+      "pinned": false,
+      "order": 52
+    },
+    {
+      "name": "美腿",
+      "pinned": false,
+      "order": 53
+    },
+    {
+      "name": "秘书",
+      "pinned": false,
+      "order": 54
+    },
+    {
+      "name": "模特",
+      "pinned": false,
+      "order": 55
+    },
+    {
+      "name": "内裤",
+      "pinned": false,
+      "order": 56
+    },
+    {
+      "name": "逆NTR",
+      "pinned": false,
+      "order": 57
+    },
+    {
+      "name": "女大学生",
+      "pinned": false,
+      "order": 58
+    },
+    {
+      "name": "女教师",
+      "pinned": false,
+      "order": 59
+    },
+    {
+      "name": "女仆",
+      "pinned": false,
+      "order": 60
+    },
+    {
+      "name": "女上司",
+      "pinned": false,
+      "order": 61
+    },
+    {
+      "name": "女上位",
+      "pinned": false,
+      "order": 62
+    },
+    {
+      "name": "女捜查官",
+      "pinned": false,
+      "order": 63
+    },
+    {
+      "name": "女捜査官",
+      "pinned": false,
+      "order": 64
+    },
+    {
+      "name": "女搜查官",
+      "pinned": false,
+      "order": 65
+    },
+    {
+      "name": "女同性恋",
+      "pinned": false,
+      "order": 66
+    },
+    {
+      "name": "女医生",
+      "pinned": false,
+      "order": 67
+    },
+    {
+      "name": "破解",
+      "pinned": false,
+      "order": 68
+    },
+    {
+      "name": "骑乘位",
+      "pinned": false,
+      "order": 69
+    },
+    {
+      "name": "情侶",
+      "pinned": false,
+      "order": 70
+    },
+    {
+      "name": "乳交",
+      "pinned": false,
+      "order": 71
+    },
+    {
+      "name": "深喉",
+      "pinned": false,
+      "order": 72
+    },
+    {
+      "name": "受孕",
+      "pinned": false,
+      "order": 73
+    },
+    {
+      "name": "熟女",
+      "pinned": false,
+      "order": 74
+    },
+    {
+      "name": "丝袜",
+      "pinned": false,
+      "order": 75
+    },
+    {
+      "name": "私处近拍",
+      "pinned": false,
+      "order": 76
+    },
+    {
+      "name": "素人",
+      "pinned": false,
+      "order": 77
+    },
+    {
+      "name": "体操服",
+      "pinned": false,
+      "order": 78
+    },
+    {
+      "name": "舔阴",
+      "pinned": false,
+      "order": 79
+    },
+    {
+      "name": "偷窥",
+      "pinned": false,
+      "order": 80
+    },
+    {
+      "name": "吞精",
+      "pinned": false,
+      "order": 81
+    },
+    {
+      "name": "温泉",
+      "pinned": false,
+      "order": 82
+    },
+    {
+      "name": "无码破解",
+      "pinned": false,
+      "order": 83
+    },
+    {
+      "name": "新娘",
+      "pinned": false,
+      "order": 84
+    },
+    {
+      "name": "性感内衣",
+      "pinned": false,
+      "order": 85
+    },
+    {
+      "name": "学生妹",
+      "pinned": false,
+      "order": 86
+    },
+    {
+      "name": "颜射",
+      "pinned": false,
+      "order": 87
+    },
+    {
+      "name": "顏射",
+      "pinned": false,
+      "order": 88
+    },
+    {
+      "name": "顔射",
+      "pinned": false,
+      "order": 89
+    },
+    {
+      "name": "淫语",
+      "pinned": false,
+      "order": 90
+    },
+    {
+      "name": "泳装",
+      "pinned": false,
+      "order": 91
+    },
+    {
+      "name": "瑜伽·健身",
+      "pinned": false,
+      "order": 92
+    },
+    {
+      "name": "职业装",
+      "pinned": false,
+      "order": 93
+    },
+    {
+      "name": "制服",
+      "pinned": false,
+      "order": 94
+    },
+    {
+      "name": "中出",
+      "pinned": false,
+      "order": 95
+    },
+    {
+      "name": "主观视角",
+      "pinned": false,
+      "order": 96
+    },
+    {
+      "name": "自慰",
+      "pinned": false,
+      "order": 97
+    },
+    {
+      "name": "M女",
+      "pinned": false,
+      "order": 98
+    },
+    {
+      "name": "SM",
+      "pinned": false,
+      "order": 99
+    }
   ]
 }
