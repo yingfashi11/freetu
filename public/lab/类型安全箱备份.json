@@ -1,11 +1,11 @@
 {
   "schema": "fn.safe-box.backup.v3",
-  "exportedAt": "2026-12-10T05:36:37.220Z",
+  "exportedAt": "2026-12-12T05:44:07.868Z",
   "kind": "genre",
   "counts": {
-    "genre": 53,
-    "pinnedGenre": 24,
-    "total": 53
+    "genre": 54,
+    "pinnedGenre": 25,
+    "total": 54
   },
   "genre": [
     "人妻",
@@ -32,15 +32,16 @@
     "肛交",
     "制服",
     "丝袜",
+    "男上司",
     "潮吹",
     "痴女",
     "大保健",
+    "大鸡巴",
     "荡妇",
     "高潮",
     "黑道",
     "后入",
     "接吻",
-    "巨根",
     "巨乳",
     "剧情",
     "口交",
@@ -86,7 +87,8 @@
     "放尿",
     "肛交",
     "制服",
-    "丝袜"
+    "丝袜",
+    "男上司"
   ],
   "pinnedWords": [
     "人妻",
@@ -112,7 +114,8 @@
     "放尿",
     "肛交",
     "制服",
-    "丝袜"
+    "丝袜",
+    "男上司"
   ],
   "pinned": {
     "genre": [
@@ -139,7 +142,8 @@
       "放尿",
       "肛交",
       "制服",
-      "丝袜"
+      "丝袜",
+      "男上司"
     ]
   },
   "items": [
@@ -264,149 +268,154 @@
       "order": 23
     },
     {
-      "name": "潮吹",
-      "pinned": false,
+      "name": "男上司",
+      "pinned": true,
       "order": 24
     },
     {
-      "name": "痴女",
+      "name": "潮吹",
       "pinned": false,
       "order": 25
     },
     {
-      "name": "大保健",
+      "name": "痴女",
       "pinned": false,
       "order": 26
     },
     {
-      "name": "荡妇",
+      "name": "大保健",
       "pinned": false,
       "order": 27
     },
     {
-      "name": "高潮",
+      "name": "大鸡巴",
       "pinned": false,
       "order": 28
     },
     {
-      "name": "黑道",
+      "name": "荡妇",
       "pinned": false,
       "order": 29
     },
     {
-      "name": "后入",
+      "name": "高潮",
       "pinned": false,
       "order": 30
     },
     {
-      "name": "接吻",
+      "name": "黑道",
       "pinned": false,
       "order": 31
     },
     {
-      "name": "巨根",
+      "name": "后入",
       "pinned": false,
       "order": 32
     },
     {
-      "name": "巨乳",
+      "name": "接吻",
       "pinned": false,
       "order": 33
     },
     {
-      "name": "剧情",
+      "name": "巨乳",
       "pinned": false,
       "order": 34
     },
     {
-      "name": "口交",
+      "name": "剧情",
       "pinned": false,
       "order": 35
     },
     {
-      "name": "滥交",
+      "name": "口交",
       "pinned": false,
       "order": 36
     },
     {
-      "name": "乱伦",
+      "name": "滥交",
       "pinned": false,
       "order": 37
     },
     {
-      "name": "轮奸",
+      "name": "乱伦",
       "pinned": false,
       "order": 38
     },
     {
-      "name": "美尻",
+      "name": "轮奸",
       "pinned": false,
       "order": 39
     },
     {
-      "name": "美乳",
+      "name": "美尻",
       "pinned": false,
       "order": 40
     },
     {
-      "name": "美少女",
+      "name": "美乳",
       "pinned": false,
       "order": 41
     },
     {
-      "name": "女仆",
+      "name": "美少女",
       "pinned": false,
       "order": 42
     },
     {
-      "name": "乳交",
+      "name": "女仆",
       "pinned": false,
       "order": 43
     },
     {
-      "name": "身材好",
+      "name": "乳交",
       "pinned": false,
       "order": 44
     },
     {
-      "name": "深插入",
+      "name": "身材好",
       "pinned": false,
       "order": 45
     },
     {
-      "name": "深喉",
+      "name": "深插入",
       "pinned": false,
       "order": 46
     },
     {
-      "name": "受孕",
+      "name": "深喉",
       "pinned": false,
       "order": 47
     },
     {
-      "name": "温泉",
+      "name": "受孕",
       "pinned": false,
       "order": 48
     },
     {
-      "name": "无毛",
+      "name": "温泉",
       "pinned": false,
       "order": 49
     },
     {
-      "name": "颜射",
+      "name": "无毛",
       "pinned": false,
       "order": 50
     },
     {
-      "name": "中出",
+      "name": "颜射",
       "pinned": false,
       "order": 51
     },
     {
-      "name": "足交",
+      "name": "中出",
       "pinned": false,
       "order": 52
+    },
+    {
+      "name": "足交",
+      "pinned": false,
+      "order": 53
     }
   ]
 }
